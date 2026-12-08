@@ -1,0 +1,48 @@
+name: tcg_inventory
+description: Inventory app for TCGs (Pokemon, One Piece, Riftbound) and K-Pop photocards.
+publish_to: "none"
+version: 0.1.0
+
+environment:
+  sdk: ">=3.4.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  # state
+  flutter_riverpod: ^2.5.1
+  # backend
+  supabase_flutter: ^2.5.0
+  flutter_dotenv: ^5.1.0
+  # local db (offline-first)
+  drift: ^2.18.0
+  sqlite3_flutter_libs: ^0.5.24
+  drift_flutter: ^0.2.0
+  path_provider: ^2.1.3
+  path: ^1.9.0
+  # scanning
+  camera: ^0.11.0
+  google_mlkit_text_recognition: ^0.13.0   # OCR fallback for card title/number
+  # utilities
+  http: ^1.2.1
+  cached_network_image: ^3.3.1
+  shared_preferences: ^2.2.3
+  uuid: ^4.4.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+  drift_dev: ^2.18.0
+  build_runner: ^2.4.11
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/catalog/pokemon.json
+    - assets/catalog/riftbound.json
+    - assets/env
+  fonts:
+    - family: CormorantGaramond
+      fonts:
+        - asset: assets/fonts/CormorantGaramond.ttf

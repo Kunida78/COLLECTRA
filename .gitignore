@@ -1,0 +1,44 @@
+# Flutter / Dart
+app/.dart_tool/
+app/build/
+app/.flutter-plugins
+app/.flutter-plugins-dependencies
+app/.packages
+app/.pub-cache/
+app/.pub/
+app/coverage/
+app/pubspec.lock
+
+# Platform build artifacts
+app/android/.gradle/
+app/android/local.properties
+app/android/app/.cxx/
+app/ios/Pods/
+app/ios/.symlinks/
+app/windows/flutter/ephemeral/
+
+# IDE
+.idea/
+*.iml
+.vscode/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Firebase
+.firebase/
+firebase-debug.log
+firebase-debug.*.log
+app/.firebaserc   # contains project id — fine to commit, but keep out of forks
+
+# Secrets: the desktop .env stays local; the web asset copy (assets/env)
+# only holds the publishable Supabase key and is intentionally committed.
+# If you ever add secret keys to either file, remove them before pushing.
+app/assets/.env
+.env
+*.env.local
+
+# Large raw data snapshots (regenerable via backend/scripts/import_cards.dart)
+data/raw/
