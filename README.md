@@ -5,6 +5,7 @@ Live site: **https://collectra-4a7da.web.app**
 A Flutter app for cataloging trading cards (Pokemon, Riftbound) and K-pop
 photocards — with a searchable 3,000+ card catalog, wishlist cart,
 collection tracking, and an offline-first database that runs in the browser.
+Huge Credits to Jessie Abbygil, Christherressa Eduward, Marcelus Mickelson and Daniel Bonaventure for supporting this project, hopefully will be helping more in this project.
 
 ## Live deployment
 
